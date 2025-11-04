@@ -1,0 +1,5 @@
+{
+  "name": "Distributed Mesh Probe System Dashboard",
+  "description": "A web interface to visualize and manage a distributed mesh probe system. It provides real-time insights into network performance, probe status, and allows for intelligent analysis via an integrated AI assistant.",
+  "requestFramePermissions": []
+}
